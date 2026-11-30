@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-23T15:01:50+00:00",
+ "updated": "2026-11-30T15:52:26+00:00",
  "servers": [
   {
    "region": "wnam",
-   "name": "store-039",
-   "domain": "https://store-039.wnam.tb-cdn.io",
-   "url": "https://store-039.wnam.tb-cdn.io/dld/100MB.bin",
+   "name": "store-040",
+   "domain": "https://store-040.wnam.tb-cdn.io",
+   "url": "https://store-040.wnam.tb-cdn.io/dld/100MB.bin",
    "lat": 34.0522,
    "lng": -118.2437
   },
@@ -27,9 +27,9 @@
   },
   {
    "region": "ecan",
-   "name": "nexus-410",
-   "domain": "https://nexus-410.ecan.tb-cdn.io",
-   "url": "https://nexus-410.ecan.tb-cdn.io/dld/100MB.bin",
+   "name": "nexus-411",
+   "domain": "https://nexus-411.ecan.tb-cdn.io",
+   "url": "https://nexus-411.ecan.tb-cdn.io/dld/100MB.bin",
    "lat": 43.6532,
    "lng": -79.3832
   },
@@ -43,9 +43,9 @@
   },
   {
    "region": "seur",
-   "name": "nexus-264",
-   "domain": "https://nexus-264.seur.tb-cdn.st",
-   "url": "https://nexus-264.seur.tb-cdn.st/dld/100MB.bin",
+   "name": "nexus-140",
+   "domain": "https://nexus-140.seur.tb-cdn.st",
+   "url": "https://nexus-140.seur.tb-cdn.st/dld/100MB.bin",
    "lat": 38.7167,
    "lng": -9.1333
   },
@@ -59,17 +59,17 @@
   },
   {
    "region": "neur",
-   "name": "nexus-354",
-   "domain": "https://nexus-354.neur.tb-cdn.st",
-   "url": "https://nexus-354.neur.tb-cdn.st/dld/100MB.bin",
+   "name": "nexus-369",
+   "domain": "https://nexus-369.neur.tb-cdn.st",
+   "url": "https://nexus-369.neur.tb-cdn.st/dld/100MB.bin",
    "lat": 51.5074,
    "lng": -0.1278
   },
   {
    "region": "ceur",
-   "name": "nexus-329",
-   "domain": "https://nexus-329.ceur.tb-cdn.st",
-   "url": "https://nexus-329.ceur.tb-cdn.st/dld/100MB.bin",
+   "name": "nexus-330",
+   "domain": "https://nexus-330.ceur.tb-cdn.st",
+   "url": "https://nexus-330.ceur.tb-cdn.st/dld/100MB.bin",
    "lat": 48.5833,
    "lng": 7.75
   },
