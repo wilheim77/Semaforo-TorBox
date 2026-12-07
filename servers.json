@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:52:26+00:00",
+ "updated": "2026-12-07T15:51:10+00:00",
  "servers": [
   {
    "region": "wnam",
@@ -59,9 +59,9 @@
   },
   {
    "region": "neur",
-   "name": "nexus-369",
-   "domain": "https://nexus-369.neur.tb-cdn.st",
-   "url": "https://nexus-369.neur.tb-cdn.st/dld/100MB.bin",
+   "name": "nexus-375",
+   "domain": "https://nexus-375.neur.tb-cdn.st",
+   "url": "https://nexus-375.neur.tb-cdn.st/dld/100MB.bin",
    "lat": 51.5074,
    "lng": -0.1278
   },
