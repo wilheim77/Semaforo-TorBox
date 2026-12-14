@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-07T15:51:10+00:00",
+ "updated": "2026-12-14T21:18:01+00:00",
  "servers": [
-  {
-   "region": "wnam",
-   "name": "store-040",
-   "domain": "https://store-040.wnam.tb-cdn.io",
-   "url": "https://store-040.wnam.tb-cdn.io/dld/100MB.bin",
-   "lat": 34.0522,
-   "lng": -118.2437
-  },
   {
    "region": "cnam",
    "name": "nexus-090",
@@ -18,18 +10,10 @@
    "lng": -87.6298
   },
   {
-   "region": "snam",
-   "name": "nexus-191",
-   "domain": "https://nexus-191.snam.tb-cdn.io",
-   "url": "https://nexus-191.snam.tb-cdn.io/dld/100MB.bin",
-   "lat": 25.7617,
-   "lng": -80.1918
-  },
-  {
    "region": "ecan",
-   "name": "nexus-411",
-   "domain": "https://nexus-411.ecan.tb-cdn.io",
-   "url": "https://nexus-411.ecan.tb-cdn.io/dld/100MB.bin",
+   "name": "nexus-410",
+   "domain": "https://nexus-410.ecan.tb-cdn.io",
+   "url": "https://nexus-410.ecan.tb-cdn.io/dld/100MB.bin",
    "lat": 43.6532,
    "lng": -79.3832
   },
@@ -42,20 +26,20 @@
    "lng": -74.006
   },
   {
-   "region": "seur",
-   "name": "nexus-140",
-   "domain": "https://nexus-140.seur.tb-cdn.st",
-   "url": "https://nexus-140.seur.tb-cdn.st/dld/100MB.bin",
-   "lat": 38.7167,
-   "lng": -9.1333
+   "region": "snam",
+   "name": "nexus-191",
+   "domain": "https://nexus-191.snam.tb-cdn.io",
+   "url": "https://nexus-191.snam.tb-cdn.io/dld/100MB.bin",
+   "lat": 25.7617,
+   "lng": -80.1918
   },
   {
-   "region": "latm",
-   "name": "nexus-268",
-   "domain": "https://nexus-268.latm.tb-cdn.cx",
-   "url": "https://nexus-268.latm.tb-cdn.cx/dld/100MB.bin",
-   "lat": -23.5505,
-   "lng": -46.6333
+   "region": "wnam",
+   "name": "wormhole-004",
+   "domain": "https://wormhole-004.wnam.tb-cdn.io",
+   "url": "https://wormhole-004.wnam.tb-cdn.io/dld/100MB.bin",
+   "lat": 34.0522,
+   "lng": -118.2437
   },
   {
    "region": "neur",
@@ -75,11 +59,27 @@
   },
   {
    "region": "weur",
-   "name": "store-068",
-   "domain": "https://store-068.weur.tb-cdn.st",
-   "url": "https://store-068.weur.tb-cdn.st/dld/100MB.bin",
+   "name": "wormhole-007",
+   "domain": "https://wormhole-007.weur.tb-cdn.st",
+   "url": "https://wormhole-007.weur.tb-cdn.st/dld/100MB.bin",
    "lat": 52.374,
    "lng": 4.8897
+  },
+  {
+   "region": "latm",
+   "name": "nexus-268",
+   "domain": "https://nexus-268.latm.tb-cdn.cx",
+   "url": "https://nexus-268.latm.tb-cdn.cx/dld/100MB.bin",
+   "lat": -23.5505,
+   "lng": -46.6333
+  },
+  {
+   "region": "nord",
+   "name": "nexus-383",
+   "domain": "https://nexus-383.nord.tb-cdn.st",
+   "url": "https://nexus-383.nord.tb-cdn.st/dld/100MB.bin",
+   "lat": 59.9139,
+   "lng": 10.7522
   },
   {
    "region": "hare",
@@ -98,14 +98,6 @@
    "lng": 0
   },
   {
-   "region": "nord",
-   "name": "nexus-383",
-   "domain": "https://nexus-383.nord.tb-cdn.st",
-   "url": "https://nexus-383.nord.tb-cdn.st/dld/100MB.bin",
-   "lat": 59.9139,
-   "lng": 10.7522
-  },
-  {
    "region": "indi",
    "name": "nexus-078",
    "domain": "https://nexus-078.indi.tb-cdn.pw",
@@ -115,9 +107,9 @@
   },
   {
    "region": "zafr",
-   "name": "nexus-211",
-   "domain": "https://nexus-211.zafr.tb-cdn.to",
-   "url": "https://nexus-211.zafr.tb-cdn.to/dld/100MB.bin",
+   "name": "nexus-210",
+   "domain": "https://nexus-210.zafr.tb-cdn.to",
+   "url": "https://nexus-210.zafr.tb-cdn.to/dld/100MB.bin",
    "lat": -26.2041,
    "lng": 28.0473
   },
